@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://frenchfries777.com/sitemap.xml
+Disallow: /
